@@ -1,8 +1,9 @@
 If you want or need Redis.IO in your Django application,m you can use Redis-Cloud.
 
-First, you need create your first database in [redis-cloud site](http://redis-cloud.com)
+First, you need create your first database in [redis-cloud site](http://redis-cloud.com).
+Here will be created the next URL: 
 
-This create the next URL (Endpoint): YOUR_REDISCLOUD_HOSTNAME:YOUR_REDISCLOUD_DB_PORT
+     Endpoint: YOUR_REDISCLOUD_HOSTNAME:YOUR_REDISCLOUD_DB_PORT
 
 For the use of Redis with Django, you need install additional packages:
 
