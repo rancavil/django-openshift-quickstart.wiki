@@ -105,8 +105,8 @@ Congrats, you has created your first Django application on Openshift...but what 
 
 Well, we go to follow some topics of the tutorial of djangoproject.
 
-Create a local develop environment
-----------------------------------
+Create a local development environment
+--------------------------------------
 
 We need to create a local environment for develop and test our application before upload it to OpenShift.
 
