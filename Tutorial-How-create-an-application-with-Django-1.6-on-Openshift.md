@@ -139,7 +139,7 @@ Testing the install.
 
 In the mysite/wsgi/openshift directory, execute:
    
-     $ python manager.py runserver
+     $ python manage.py runserver
 
 Login with the admin user.
 
