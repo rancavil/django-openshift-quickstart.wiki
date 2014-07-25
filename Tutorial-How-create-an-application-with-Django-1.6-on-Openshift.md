@@ -2,7 +2,7 @@ First all, you must have an account on Openshift and the rhc client tool install
 
 You can create the account [here](https://www.openshift.com/app/account/new)
 
-Install RHC client tool done so:
+Once you have ruby installed, Install RHC client tool like so:
 
      $ sudo gem install rhc
 
@@ -12,9 +12,14 @@ Create a python-2.7 application on Openshift.
 
      $ rhc app create -a mysite -t python-2.7
 
+Notice your git remote address for later use.
+
+
 Now add this upstream repo.
 
+     $ mkdir mysite
      $ cd mysite
+     $ git init
      $ git remote add upstream -m master git://github.com/rancavil/django-openshift-quickstart.git
      $ git pull -s recursive -X theirs upstream master
 
@@ -80,8 +85,9 @@ First edit the setup.py file located in mysite directory, and put your personal 
 Save the changes.
 
 Then you can make.
- 
-     $ git push
+     $ git remote add openshift -f <openshift-git-repo-url> 
+     $ git merge openshift/master -s recursive -X ours
+     $ git push openshift HEAD
 
 With the push, we "load" this directory structure on our Openshift account...You can check in your navigator.
 
@@ -252,4 +258,3 @@ With this mini - tutorial, we have shown how to start developing an application 
 You can follow the steps in the tutorial [djangoproject](https://docs.djangoproject.com/en/1.6/intro/tutorial01/).
 
 I always recommend to test locally the changes, before uploading to the cloud (OpenShift). Try every change in our local team and then we're sure it got on OpenShift.
-
