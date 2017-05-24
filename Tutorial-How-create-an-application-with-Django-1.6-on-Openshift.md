@@ -85,6 +85,7 @@ First edit the setup.py file located in mysite directory, and put your personal 
 Save the changes.
 
 Then you can make.
+
      $ git remote add openshift -f <openshift-git-repo-url> 
      $ git merge openshift/master -s recursive -X ours
      $ git push openshift HEAD
@@ -95,7 +96,7 @@ With the push, we "load" this directory structure on our Openshift account...You
 
 When we make the push, all task are execute automatically for install and configure Django on Openshift. This executes $ python setup.py install on the remote Openshift for us.
 
-Basically the tasks sequence are: 
+Basically the task sequence is: 
 
 1. Install Django 1.6 and all packages in install_require of the setup.py file.
 2. Execute the script deploy (file located in mysite/.openshift/action_hook)
